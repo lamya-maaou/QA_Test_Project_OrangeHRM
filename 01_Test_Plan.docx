@@ -1,0 +1,53 @@
+Titre : Test Plan - OrangeHRM Demo
+Version du plan : 1.0
+Préparé par : Lamya Maaou
+Date : 31/10/2025
+
+1.Objectif du test:
+Ce plan décrit la stratégie et les activités de test pour 
+l’application OrangeHRM Demo, afin de vérifier la stabilité,
+la fiabilité et la conformité fonctionnelle du système.
+
+2.Périmètre:
+Modules testés :
+    1-Authentification (login / logout / Mot de passe oublié / Change Password)
+    2-Admin (User Management / Job / Organization / Qualifications / Nationalities / More)
+    3-PIM (Configuration / Employee List / Add Employee / Reports)
+    4-Leave (Apply / My Leave / Entitlements / Reports / Configure / Leave List / More)
+    5-Time (Timesheets / Attendance / Reports / Project Info)
+    6-Recruitment (Candidates / Vacancies)
+    7-My Info (Personal Details / Contact Details / Emergency Contacts / Dependents / Immigration / Job / Salary / Report-to / Qualifications / Memberships)
+    8-Performance (Configure / Manage Reviews / My Trackers / Employee Trackers)
+    9-Dashboard
+    10-Directory
+    11-Maintenance
+    12-Claim (Configuration / Submit Claim / My Claims / Employee Claims / Assign Claim)
+    13-Buzz 
+    14-About
+    15-Support
+    16-Change Password
+    17-Help
+    18-Upgrade
+
+3.Types de tests:
+    -Tests fonctionnels
+    -Tests d’interface utilisateur
+    -Tests de régression
+    -Tests automatisés (Selenium + PyTest)
+    
+4. Environnement de test :
+    Système : Windows 11
+    Navigateur : FireFox Developer Edition
+    URL : https://opensource-demo.orangehrmlive.com
+
+5. Outils utilisés :
+    -Gestion des tests : Google Sheets
+    -Rapports de bugs : Jira
+    -Capture d'écran : Snipping Tool
+
+6. Livrables :
+    -Cas de test
+    -Rapports de bugs
+    -Rapport final de test
+
+
